@@ -289,14 +289,65 @@
             font-size: 13px;
         }
 
-        .recommendation-career {
-            font-weight: 500;
-            color: var(--primary-color);
+        .recommendation-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4px;
         }
 
-        .recommendation-skills {
+        .confidence-score {
+            background: var(--accent-color);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .learning-path {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .learning-path-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .course-item {
+            background: var(--secondary-color);
+            border-radius: 8px;
+            padding: 10px 12px;
+            margin-bottom: 8px;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .course-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+
+        .course-link:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+
+        .course-description {
             color: var(--text-secondary);
-            margin-top: 4px;
+            font-size: 12px;
+            line-height: 1.4;
         }
 
         /* Input Area */
@@ -678,27 +729,60 @@
                     
                     const title = document.createElement('div');
                     title.className = 'recommendation-title';
-                    title.textContent = 'Career Recommendations:';
+                    title.innerHTML = '<i class="fas fa-lightbulb"></i> AI-Powered Career Recommendations:';
                     recommendations.appendChild(title);
 
-                    data.career_recommendations.slice(0, 3).forEach(rec => {
+                    data.career_recommendations.slice(0, 3).forEach((rec, index) => {
                         const item = document.createElement('div');
                         item.className = 'recommendation-item';
                         
-                        const career = document.createElement('div');
-                        career.className = 'recommendation-career';
-                        career.textContent = rec.career;
+                        const header = document.createElement('div');
+                        header.className = 'recommendation-header';
+                        header.innerHTML = `<strong>${index + 1}. ${rec.career}</strong> 
+                                           <span class="confidence-score">${Math.round(rec.confidence * 100)}% match</span>`;
                         
                         const skills = document.createElement('div');
                         skills.className = 'recommendation-skills';
-                        skills.textContent = rec.skills.substring(0, 100) + (rec.skills.length > 100 ? '...' : '');
+                        skills.innerHTML = `<i class="fas fa-tools"></i> Skills: ${rec.skills.substring(0, 100)}${rec.skills.length > 100 ? '...' : ''}`;
                         
-                        item.appendChild(career);
+                        item.appendChild(header);
                         item.appendChild(skills);
                         recommendations.appendChild(item);
                     });
 
                     content.appendChild(recommendations);
+                }
+
+                // Add learning path if available
+                if (data && data.learning_path && data.learning_path.recommended_courses && data.learning_path.recommended_courses.length > 0) {
+                    const learningPath = document.createElement('div');
+                    learningPath.className = 'learning-path';
+                    
+                    const pathTitle = document.createElement('div');
+                    pathTitle.className = 'learning-path-title';
+                    pathTitle.innerHTML = '<i class="fas fa-graduation-cap"></i> Recommended Courses:';
+                    learningPath.appendChild(pathTitle);
+
+                    data.learning_path.recommended_courses.slice(0, 3).forEach(course => {
+                        const courseItem = document.createElement('div');
+                        courseItem.className = 'course-item';
+                        
+                        const courseLink = document.createElement('a');
+                        courseLink.href = course.url;
+                        courseLink.target = '_blank';
+                        courseLink.className = 'course-link';
+                        courseLink.innerHTML = `<i class="fas fa-external-link-alt"></i> ${course.title}`;
+                        
+                        const courseDesc = document.createElement('div');
+                        courseDesc.className = 'course-description';
+                        courseDesc.textContent = course.description;
+                        
+                        courseItem.appendChild(courseLink);
+                        courseItem.appendChild(courseDesc);
+                        learningPath.appendChild(courseItem);
+                    });
+
+                    content.appendChild(learningPath);
                 }
 
                 messageDiv.appendChild(avatar);

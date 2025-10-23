@@ -1,0 +1,176 @@
+{
+  "technology": {
+    "elementary": [
+      {
+        "title": "Scratch Programming for Kids",
+        "url": "https://scratch.mit.edu/",
+        "type": "interactive",
+        "description": "Learn programming through visual blocks"
+      },
+      {
+        "title": "Hour of Code",
+        "url": "https://hourofcode.com/",
+        "type": "tutorial",
+        "description": "Introduction to computer science concepts"
+      }
+    ],
+    "middle": [
+      {
+        "title": "Python for Beginners",
+        "url": "https://www.codecademy.com/learn/learn-python-3",
+        "type": "course",
+        "description": "Learn Python programming fundamentals"
+      },
+      {
+        "title": "Web Development Basics",
+        "url": "https://www.freecodecamp.org/",
+        "type": "bootcamp",
+        "description": "HTML, CSS, and JavaScript fundamentals"
+      }
+    ],
+    "high": [
+      {
+        "title": "AP Computer Science A",
+        "url": "https://apcentral.collegeboard.org/courses/ap-computer-science-a",
+        "type": "course",
+        "description": "College-level computer science curriculum"
+      },
+      {
+        "title": "Java Programming",
+        "url": "https://www.oracle.com/java/technologies/javase/codeconventions-introduction.html",
+        "type": "documentation",
+        "description": "Learn Java programming language"
+      }
+    ],
+    "college": [
+      {
+        "title": "MIT Introduction to Computer Science",
+        "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+        "type": "course",
+        "description": "Comprehensive computer science fundamentals"
+      },
+      {
+        "title": "Full Stack Web Development",
+        "url": "https://www.coursera.org/specializations/full-stack-web-development",
+        "type": "specialization",
+        "description": "Complete web development specialization"
+      }
+    ]
+  },
+  "healthcare": {
+    "elementary": [
+      {
+        "title": "Kids Health Basics",
+        "url": "https://kidshealth.org/",
+        "type": "resource",
+        "description": "Understanding health and wellness"
+      },
+      {
+        "title": "Human Body Exploration",
+        "url": "https://www.nationalgeographic.com/science/health-and-human-body/",
+        "type": "interactive",
+        "description": "Learn about human anatomy"
+      }
+    ],
+    "middle": [
+      {
+        "title": "Biology Fundamentals",
+        "url": "https://www.khanacademy.org/science/biology",
+        "type": "course",
+        "description": "Introduction to biological sciences"
+      },
+      {
+        "title": "Health Sciences Introduction",
+        "url": "https://www.edx.org/learn/health",
+        "type": "course",
+        "description": "Overview of health science careers"
+      }
+    ],
+    "high": [
+      {
+        "title": "AP Biology",
+        "url": "https://apcentral.collegeboard.org/courses/ap-biology",
+        "type": "course",
+        "description": "Advanced placement biology curriculum"
+      },
+      {
+        "title": "Medical Terminology",
+        "url": "https://www.coursera.org/learn/clinical-terminology",
+        "type": "course",
+        "description": "Essential medical vocabulary"
+      }
+    ],
+    "college": [
+      {
+        "title": "Pre-Medical Studies",
+        "url": "https://www.aamc.org/students/aspiring/requirements",
+        "type": "pathway",
+        "description": "Pre-med requirements and guidance"
+      },
+      {
+        "title": "Nursing Fundamentals",
+        "url": "https://www.nursingworld.org/",
+        "type": "resource",
+        "description": "Introduction to nursing profession"
+      }
+    ]
+  },
+  "science": {
+    "elementary": [
+      {
+        "title": "NASA Kids Club",
+        "url": "https://www.nasa.gov/audience/forkids/",
+        "type": "interactive",
+        "description": "Space science for kids"
+      },
+      {
+        "title": "National Geographic Kids Science",
+        "url": "https://kids.nationalgeographic.com/science/",
+        "type": "resource",
+        "description": "Fun science exploration"
+      }
+    ],
+    "middle": [
+      {
+        "title": "Khan Academy Science",
+        "url": "https://www.khanacademy.org/science",
+        "type": "course",
+        "description": "Comprehensive science curriculum"
+      },
+      {
+        "title": "PhET Interactive Simulations",
+        "url": "https://phet.colorado.edu/",
+        "type": "simulation",
+        "description": "Interactive science simulations"
+      }
+    ],
+    "high": [
+      {
+        "title": "AP Physics",
+        "url": "https://apcentral.collegeboard.org/courses/ap-physics-1",
+        "type": "course",
+        "description": "Advanced placement physics"
+      },
+      {
+        "title": "Chemistry Fundamentals",
+        "url": "https://www.khanacademy.org/science/chemistry",
+        "type": "course",
+        "description": "Complete chemistry curriculum"
+      }
+    ],
+    "college": [
+      {
+        "title": "MIT OpenCourseWare Science",
+        "url": "https://ocw.mit.edu/courses/find-by-topic/#cat=science",
+        "type": "course",
+        "description": "University-level science courses"
+      },
+      {
+        "title": "Coursera Science Degrees",
+        "url": "https://www.coursera.org/browse/physical-science-and-engineering",
+        "type": "degree",
+        "description": "Online science degree programs"
+      }
+    ]
+  }
+}
